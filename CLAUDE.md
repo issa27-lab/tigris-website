@@ -43,6 +43,18 @@ Each HTML page is self-contained for its layout but loads `styles.css` and `scri
 
 `services/` and `areas/` pages use **absolute paths** (`/styles.css`, `/images/...`, `/about`) because they live one folder deep. They duplicate the same topbar/nav/footer as the root pages, so a nav or footer change means updating all 22 HTML files. Each page carries its own `<style>` block, JSON-LD (Service or WebPage + BreadcrumbList + FAQPage), canonical, and the Google tag. Do not use the word "OEM" in new copy — say "DOT-certified glass".
 
+## Spanish version (added Dec 2026)
+
+`es/` mirrors every English page except privacy, terms and 404 (`/about` -> `/es/about`). English is the default; there is no automatic redirect. The switch is in the top bar.
+
+- **Any change to an English page must also be made on its `es/` twin** (same file name), and the other way around.
+- Every page pair has `hreflang` links (en, es, x-default = en) and both URLs are in sitemap.xml.
+- Spanish copy uses "usted", links to `/es/...`, and says "vidrio certificado por el DOT", never "OEM".
+- Privacy and Terms stay in English and are labelled "(en inglés)".
+- Tigris answers the phone in English and Spanish.
+
+**ADAS calibration is never included in the windshield price** (owner, Dec 28, 2026), including the $630 Tesla offer. Always say it is priced separately.
+
 ## Critical: shared header/footer/nav
 
 Every page has the same `<nav>`, `<footer>`, top bar, and breadcrumb structure. **There's no template engine — these are duplicated across all 7 HTML files.**
